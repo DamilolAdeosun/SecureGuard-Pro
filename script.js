@@ -817,40 +817,40 @@ class TestimonialsManager {
       {
         id: 1,
         text: "SecureGuard Pro provided exceptional personal security for our executive team. Their professionalism and attention to detail gave us complete peace of mind during high-risk situations.",
-        author: "Sarah Johnson",
-        position: "CEO, TechCorp Industries",
+        author: "Amina Yusuf",
+        position: "Facility Manager, Abuja",
         avatar: "public/professional-business-woman-ceo.jpg",
         rating: 5,
       },
       {
         id: 2,
         text: "The convoy protection service was flawless. Every detail was meticulously planned and executed. I felt completely secure throughout the entire journey.",
-        author: "Michael Chen",
-        position: "Government Official",
+        author: "Tunde Balogun",
+        position: "Operations Director, Ibadan",
         avatar: "public/professional-businessman-client.jpg",
         rating: 5,
       },
       {
         id: 3,
         text: "Their home security system is state-of-the-art. The 24/7 monitoring and rapid response capabilities are exactly what we needed for our family's safety.",
-        author: "Emily Rodriguez",
-        position: "Private Client",
+        author: "Chioma Okafor",
+        position: "Business Owner, Lagos",
         avatar: "public/professional-business-woman-ceo.jpg",
         rating: 5,
       },
       {
         id: 4,
         text: "Outstanding escort services for our corporate events. The security team was discrete, professional, and highly effective. Highly recommended!",
-        author: "David Thompson",
-        position: "Event Coordinator",
+        author: "Emmanuel Igiebor",
+        position: "Property Consultant, Benin City",
         avatar: "public/professional-businessman-client.jpg",
         rating: 5,
       },
       {
         id: 5,
         text: "SecureGuard Pro's security equipment and technology solutions transformed our facility's protection capabilities. Their expertise is unmatched.",
-        author: "Lisa Wang",
-        position: "Facility Manager",
+        author: "Blessing Edeh",
+        position: "Estate Administrator, Port Harcourt",
         avatar: "public/professional-business-woman-ceo.jpg",
         rating: 5,
       },
@@ -1143,7 +1143,7 @@ class ContactFormManager {
     const inputs = this.form.querySelectorAll("input[required], textarea[required]")
     let isValid = true
 
-    inputs.forEach((input) => {
+    inputs.forEach((input) => {x
       if (!this.validateField(input)) {
         isValid = false
       }
@@ -1524,7 +1524,7 @@ class PerformanceManager {
       padding: 8px;
       text-decoration: none;
       border-radius: 4px;
-      z-index: 1001;
+      z-index: 100;
       transition: top 0.3s;
     `
 
