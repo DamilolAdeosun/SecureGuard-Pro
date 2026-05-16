@@ -816,7 +816,7 @@ class TestimonialsManager {
     this.testimonials = [
       {
         id: 1,
-        text: "SecureGuard Pro provided exceptional personal security for our executive team. Their professionalism and attention to detail gave us complete peace of mind during high-risk situations.",
+        text: "overwatchlogistics provided exceptional personal security for our executive team. Their professionalism and attention to detail gave us complete peace of mind during high-risk situations.",
         author: "Amina Yusuf",
         position: "Facility Manager, Abuja",
         avatar: "public/professional-business-woman-ceo.jpg",
@@ -848,7 +848,7 @@ class TestimonialsManager {
       },
       {
         id: 5,
-        text: "SecureGuard Pro's security equipment and technology solutions transformed our facility's protection capabilities. Their expertise is unmatched.",
+        text: "overwatchlogistics's security equipment and technology solutions transformed our facility's protection capabilities. Their expertise is unmatched.",
         author: "Blessing Edeh",
         position: "Estate Administrator, Port Harcourt",
         avatar: "public/professional-business-woman-ceo.jpg",
